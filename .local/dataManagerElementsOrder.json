@@ -1,0 +1,52 @@
+{
+  "Workflows": [
+    {
+      "Path": "GroceryList.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": null,
+      "ArgumentsSectionElementsOrder": null,
+      "ConstantsSectionElementsOrder": null,
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "MealPlanner.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "userIngredientsRaw&Sequence_1",
+        "htmlContent&Sequence_1",
+        "output&Sequence_1",
+        "x&Sequence_1",
+        "ingredientsRecepe&Sequence_1",
+        "recepeMatch&Sequence_1",
+        "jsonText&Sequence_1",
+        "ingredients&Sequence_1",
+        "userIngredients&Sequence_1",
+        "jsonObject&Sequence_1"
+      ],
+      "ArgumentsSectionElementsOrder": [],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": null,
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [],
+      "ArgumentsSectionElementsOrder": null,
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Main.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "invokeGroceryList&Sequence_1",
+        "recepiesExists&Sequence_1",
+        "lastModifeRecepies&Sequence_1",
+        "userChoice&Sequence_1"
+      ],
+      "ArgumentsSectionElementsOrder": [],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    }
+  ]
+}
