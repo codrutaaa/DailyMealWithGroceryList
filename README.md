@@ -78,5 +78,11 @@ Run the ```Main.xaml``` workflow:
 * An HTML file ```showRecepies.html``` will be generated with your personalized meal plan.
 * Open this file in your web browser to view and interact with it.
 
-* ![image](https://github.com/user-attachments/assets/9f929024-99a8-4520-8c75-e8c8885e455b)
+  ![image](https://github.com/user-attachments/assets/9f929024-99a8-4520-8c75-e8c8885e455b)
 
+## Team Members
+
+This project was developed collaboratively by:
+
+- **Lacatus Codruta Alexandra** - [GitHub Profile](https://github.com/codrutaaa)
+- **Carmen Theodora Crăciun** - [GitHub Profile](https://github.com/CarmenTheodoraCraciun)
